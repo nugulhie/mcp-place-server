@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.mypy_cache/
+.ruff_cache/
+server.log
+.DS_Store
+*.egg-info/
+dist/
+build/
+.idea/
+uv.lock
